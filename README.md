@@ -92,21 +92,6 @@ A aplicação roda inteiramente no console.
 
 ---
 
-## 🚀 Possíveis Melhorias Futuras
-
-* Integração com banco de dados (JDBC / JPA)
-* Uso de `HashMap` para indexação por número da conta
-* Separação em camadas (Service / Repository)
-* Interface gráfica
-* API REST
-
----
-
-## 👨‍💻 Autor
-
-Projeto desenvolvido para fins de estudo e prática de Java.
-
----
 
 ## 📚 Conceitos Trabalhados
 
@@ -120,4 +105,3 @@ Projeto desenvolvido para fins de estudo e prática de Java.
 
 ---
 
-💡 Projeto ideal para consolidar fundamentos antes de evoluir para Spring Boot ou integração com banco de dados.
